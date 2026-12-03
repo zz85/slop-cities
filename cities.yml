@@ -589,11 +589,11 @@ cities:
             flags: [isometric, own engine]
             screenshot: screenshots/warsaw-isometric-warsaw.jpg
           - tag: Around Warsaw
-            source: https://github.com/LubomirOlshansky/AroundWarsaw
+            play: https://aroundwarsaw.app/beta/
             added: 2026-11-01
             by: "@olshansky93"
-            desc: "A small-car arcade drive (and a helicopter) through the real centre of Warsaw from OpenStreetMap and GUGiK data, built in Godot for iPhone and Android: gentle police, side jobs and a car radio. Free and MIT; beta sign-up at [aroundwarsaw.app](https://aroundwarsaw.app)."
-            flags: [own engine, source only]
+            desc: "A small-car arcade drive (and a helicopter) through the real centre of Warsaw from OpenStreetMap and GUGiK data, built in Godot for iPhone and Android: gentle police, side jobs and a car radio. Open beta: [iPhone (TestFlight)](https://testflight.apple.com/join/dKEKRncj) · [Android (Google Play)](https://play.google.com/apps/testing/com.olshanskysoft.nocnawarszawa)."
+            flags: [own engine, WIP]
             screenshot: screenshots/warsaw-around-warsaw.jpg
           - tag: Szczęśliwe Bielany
             play: https://raw.githack.com/keymaker2005/szczesliwe-bielany/main/index.html
