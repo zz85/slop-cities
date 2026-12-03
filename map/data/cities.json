@@ -1799,14 +1799,14 @@
     {
      "title": "Warsaw, Poland (Around Warsaw)",
      "links": {
-      "source": "https://github.com/LubomirOlshansky/AroundWarsaw"
+      "play": "https://aroundwarsaw.app/beta/"
      },
      "author": "@olshansky93",
      "authorUrl": "https://x.com/olshansky93",
-     "desc": "A small-car arcade drive (and a helicopter) through the real centre of Warsaw from OpenStreetMap and GUGiK data, built in Godot for iPhone and Android: gentle police, side jobs and a car radio. Free and MIT; beta sign-up at aroundwarsaw.app.",
+     "desc": "A small-car arcade drive (and a helicopter) through the real centre of Warsaw from OpenStreetMap and GUGiK data, built in Godot for iPhone and Android: gentle police, side jobs and a car radio. Open beta: iPhone (TestFlight) · Android (Google Play).",
      "flags": [
       "own engine",
-      "source only"
+      "WIP"
      ],
      "screenshot": "screenshots/warsaw-around-warsaw.jpg",
      "pick": false,
