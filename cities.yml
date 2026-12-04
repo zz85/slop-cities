@@ -716,9 +716,19 @@ cities:
             added: 2026-11-10
             source: https://github.com/VibezZzCoder/euc-sanfrancisco
             by: VibezZzCoder
-            desc: "SF Spin-off: EUC Thrills: ride an electric unicycle across San Francisco, over the Golden Gate Bridge, with the riding physics of EUC Thrills. Early access."
-            flags: [WIP]
+            desc: "SF Spin-off: EUC Thrills expands unable12’s Slop San Francisco with rideable outer neighborhoods, a rebuilt Golden Gate Bridge, and a reworked Lombard Street. Explore the city on an electric unicycle with EUC Thrills riding physics. [Watch the trailer](https://www.youtube.com/watch?v=ChHUm-oSLv4)."
             screenshot: screenshots/san-francisco-euc-thrills.jpg
+
+      - city: San Juan
+        country: Puerto Rico
+        coords: [18.4661, -66.1179]
+        takes:
+          - play: https://vibezzzcoder.github.io/euc-sanjuan/
+            added: 2026-11-24
+            source: https://github.com/VibezZzCoder/euc-sanjuan
+            by: VibezZzCoder
+            desc: "An original 3D recreation of Old San Juan. Ride an electric unicycle from El Morro’s fortifications to the colorful streets of La Perla in San Juan Spin-off: EUC Thrills."
+            screenshot: screenshots/san-juan.jpg
 
       - city: Seattle
         country: USA
