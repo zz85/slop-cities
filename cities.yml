@@ -685,6 +685,18 @@ cities:
             flags: [own engine]
             screenshot: screenshots/boston.jpg
 
+      - city: Chicago
+        country: USA
+        coords: [41.882, -87.627]
+        takes:
+          - play: https://tinychicago.com/
+            added: 2026-12-07
+            by: Pranav Karra
+            by_url: https://pranavkarra.me
+            desc: "tiny chicago: downtown Chicago as one isometric illustrated map that turns between eight headings in 3D, painted by image models from Google's 3D map. More of the city is still being added."
+            flags: [isometric, own engine, WIP]
+            screenshot: screenshots/chicago.jpg
+
       - city: Glens Falls
         country: USA
         coords: [43.3095, -73.6440]
