@@ -1989,6 +1989,37 @@
    ]
   },
   {
+   "id": "chicago",
+   "city": "Chicago",
+   "country": "USA",
+   "region": "North America",
+   "lat": 41.882,
+   "lon": -87.627,
+   "original": false,
+   "entries": [
+    {
+     "title": "Chicago, USA",
+     "links": {
+      "play": "https://tinychicago.com/"
+     },
+     "author": "Pranav Karra",
+     "authorUrl": "https://pranavkarra.me",
+     "desc": "tiny chicago: downtown Chicago as one isometric illustrated map that turns between eight headings in 3D, painted by image models from Google's 3D map. More of the city is still being added.",
+     "flags": [
+      "isometric",
+      "own engine",
+      "WIP"
+     ],
+     "screenshot": "screenshots/chicago.jpg",
+     "pick": false,
+     "added": "2026-12-07",
+     "tag": null
+    }
+   ],
+   "remixes": [],
+   "parents": []
+  },
+  {
    "id": "ciudad-obregon",
    "city": "Ciudad Obregón",
    "country": "Mexico",
