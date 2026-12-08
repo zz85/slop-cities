@@ -292,6 +292,16 @@ cities:
             screenshot: screenshots/taipei-sc0vu.jpg
 
 
+      - city: Jakarta
+        country: Indonesia
+        coords: [-6.1951, 106.8231]
+        takes:
+          - play: https://jakarta.brianrianrehan.com/
+            source: https://github.com/brianrianrehan/slop-jakarta
+            added: 2026-12-08
+            by: brianrianrehan
+            desc: "Slop Jakarta: explore Kota Tua, Monas, Sudirman–Thamrin, GBK and Blok M on foot, by car, bicycle or helicopter."
+
     Europe:
       - city: Barcelona
         country: Spain

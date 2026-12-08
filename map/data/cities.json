@@ -614,6 +614,36 @@
    "parents": []
   },
   {
+   "id": "jakarta",
+   "city": "Jakarta",
+   "country": "Indonesia",
+   "region": "Asia",
+   "lat": -6.1951,
+   "lon": 106.8231,
+   "original": false,
+   "entries": [
+    {
+     "title": "Jakarta, Indonesia",
+     "links": {
+      "play": "https://jakarta.brianrianrehan.com/",
+      "source": "https://github.com/brianrianrehan/slop-jakarta"
+     },
+     "author": "brianrianrehan",
+     "authorUrl": "https://github.com/brianrianrehan",
+     "desc": "Slop Jakarta: explore Kota Tua, Monas, Sudirman–Thamrin, GBK and Blok M on foot, by car, bicycle or helicopter.",
+     "flags": [],
+     "screenshot": null,
+     "pick": false,
+     "added": "2026-12-08",
+     "tag": null
+    }
+   ],
+   "remixes": [],
+   "parents": [
+    "new-york"
+   ]
+  },
+  {
    "id": "niseko",
    "city": "Niseko",
    "country": "Japan",
