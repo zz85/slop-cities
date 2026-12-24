@@ -95,6 +95,7 @@ Entries marked *(source only)* have no live demo yet; clone and serve locally. *
 
 ### Asia
 
+- **Almaty, Kazakhstan** - [Play](https://almaty-2026.sskd.tech/) · [Source](https://github.com/etozhealkhipce/almaty-2026) - by [etozhealkhipce](https://github.com/etozhealkhipce). Almaty by Bicycle: ride a classic bike through the whole city, with 308,000 buildings from OpenStreetMap on the real relief, from the Barakholka market up to the Shymbulak ski resort. A map with 31 places to jump to, and route finding. English, Russian and Kazakh; desktop only. *(own engine)*
 - **Bangkok, Thailand** - [Play](https://raw.githack.com/olivalcf/slop-bangkok/main/index.html) · [Source](https://github.com/olivalcf/slop-bangkok) - by [olivalcf](https://github.com/olivalcf). A stylized Bangkok around Sukhumvit, with meter taxis. *(githack)*
 - **Daejeon, South Korea** - [Play](https://abirdcity.com/city/daejeon?lang=en) · [Tweet](https://x.com/ggybbo220913/status/2115066376440455466) - by [@ggybbo220913](https://x.com/ggybbo220913). abirdcity: the whole city from OpenStreetMap in PlayCanvas. Drive a Roadster up a skyscraper wall, fly a pteranodon over Hanbit Tower, or jump to Daejeon in the year 2300. *(own engine)*
 - **Dubai, UAE** - [Play](https://slop-dubai-kfmedia.netlify.app/) · [Tweet](https://x.com/kayf2010/status/2114050750074548626) - by [@kayf2010](https://x.com/kayf2010). Slop Dubai: jump to Burj Khalifa, Museum of the Future, Dubai Frame, Burj Al Arab, Palm Jumeirah and Dubai Marina.

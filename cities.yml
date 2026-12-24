@@ -71,6 +71,18 @@ cities:
             screenshot: screenshots/nairobi.jpg
 
     Asia:
+      - city: Almaty
+        country: Kazakhstan
+        coords: [43.2389, 76.9270]
+        takes:
+          - play: https://almaty-2026.sskd.tech/
+            added: 2026-12-24
+            source: https://github.com/etozhealkhipce/almaty-2026
+            by: etozhealkhipce
+            desc: "Almaty by Bicycle: ride a classic bike through the whole city, with 308,000 buildings from OpenStreetMap on the real relief, from the Barakholka market up to the Shymbulak ski resort. A map with 31 places to jump to, and route finding. English, Russian and Kazakh; desktop only."
+            flags: [own engine]
+            screenshot: screenshots/almaty.jpg
+
       - city: Bangkok
         country: Thailand
         coords: [13.7367, 100.5608]
