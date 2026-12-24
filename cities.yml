@@ -79,7 +79,7 @@ cities:
             added: 2026-12-24
             source: https://github.com/etozhealkhipce/almaty-2026
             by: etozhealkhipce
-            desc: "Almaty by Bicycle: ride a classic bike through the whole city, with 308,000 buildings from OpenStreetMap on the real relief, from the Barakholka market up to the Shymbulak ski resort. A map with 31 places to jump to, and route finding. English, Russian and Kazakh; desktop only."
+            desc: "Almaty by Bicycle: ride a classic bike through the whole city, with 196,000 buildings from OpenStreetMap on the real relief, from the Barakholka market up to the Shymbulak ski resort. A map with 31 places to jump to, and route finding. English, Russian and Kazakh; desktop only."
             flags: [own engine]
             screenshot: screenshots/almaty.jpg
 
