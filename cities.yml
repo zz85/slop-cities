@@ -568,6 +568,16 @@ cities:
             desc: "Slop València: Ciutat Vella, the Eixample and Russafa, the Túria gardens, the City of Arts and Sciences and the beaches at 1:1, with every Catastro building at its LiDAR-measured height and the city's 86,000 inventoried trees. On foot, by taxi, bike, scooter or helicopter. Adapted from Slop Barcelona."
             screenshot: screenshots/valencia.jpg
 
+      - city: Kraków
+        country: Poland
+        coords: [50.0617, 19.9373]
+        takes:
+          - play: https://cracow.gg/
+            added: 2026-12-26
+            desc: "Cracow Ride: the real Kraków in first person by bike, scooter or skateboard, on any of twelve days of its year: the doughnut queue on Fat Thursday, the Lajkonik dancing through town, wreaths on the Vistula at midsummer, glowing szopki in the December snow. Skate and sledge in winter, or get off and walk through the Cloth Hall. In English and Polish, also at [krakow.gg](https://krakow.gg/)."
+            flags: [own engine]
+            screenshot: screenshots/krakow.jpg
+
       - city: Warsaw
         country: Poland
         coords: [52.2297, 21.0122]
