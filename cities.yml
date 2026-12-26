@@ -323,6 +323,16 @@ cities:
             flags: [own engine]
             screenshot: screenshots/berlin-nk-gta.jpg
 
+      - city: Bonn
+        country: Germany
+        coords: [50.7374, 7.0982]
+        takes:
+          - play: https://game.bonndrive.de/
+            added: 2026-12-26
+            by: randomsnowflake
+            desc: Bonn Drive lets you drive along the Rhine, explore on foot or fly a helicopter over Bonn, with missions and police chases.
+            flags: [own engine]
+            screenshot: screenshots/bonn.jpg
       - city: Aalborg
         country: Denmark
         coords: [57.0488, 9.9217]
