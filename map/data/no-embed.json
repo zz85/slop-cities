@@ -1,11 +1,23 @@
 [
  {
+  "url": "https://abirdcity.com/city/daejeon?lang=en",
+  "why": "X-Frame-Options: sameorigin"
+ },
+ {
   "url": "https://blessxu.cn/project/zhujiang-city/",
   "why": "X-Frame-Options: sameorigin"
  },
  {
   "url": "https://huggingface.co/spaces/mehmetkeremturkcan/valdrada",
   "why": "X-Frame-Options: deny"
+ },
+ {
+  "url": "https://iso.sloptoronto.ca/",
+  "why": "CSP frame-ancestors 'none'"
+ },
+ {
+  "url": "https://sauga.mohameda.li",
+  "why": "X-Frame-Options: sameorigin"
  },
  {
   "url": "https://slop-calgary.edwinzhang.com",

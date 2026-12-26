@@ -1350,6 +1350,35 @@
    ]
   },
   {
+   "id": "krakow",
+   "city": "Kraków",
+   "country": "Poland",
+   "region": "Europe",
+   "lat": 50.0617,
+   "lon": 19.9373,
+   "original": false,
+   "entries": [
+    {
+     "title": "Kraków, Poland",
+     "links": {
+      "play": "https://cracow.gg/"
+     },
+     "author": null,
+     "authorUrl": null,
+     "desc": "Cracow Ride: the real Kraków in first person by bike, scooter or skateboard, on any of twelve days of its year: the doughnut queue on Fat Thursday, the Lajkonik dancing through town, wreaths on the Vistula at midsummer, glowing szopki in the December snow. Skate and sledge in winter, or get off and walk through the Cloth Hall. In English and Polish, also at krakow.gg.",
+     "flags": [
+      "own engine"
+     ],
+     "screenshot": "screenshots/krakow.jpg",
+     "pick": false,
+     "added": "2026-12-26",
+     "tag": null
+    }
+   ],
+   "remixes": [],
+   "parents": []
+  },
+  {
    "id": "las-palmas-de-gran-canaria",
    "city": "Las Palmas de Gran Canaria",
    "country": "Spain",
