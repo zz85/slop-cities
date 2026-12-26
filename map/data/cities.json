@@ -1104,6 +1104,35 @@
    ]
   },
   {
+   "id": "bonn",
+   "city": "Bonn",
+   "country": "Germany",
+   "region": "Europe",
+   "lat": 50.7374,
+   "lon": 7.0982,
+   "original": false,
+   "entries": [
+    {
+     "title": "Bonn, Germany",
+     "links": {
+      "play": "https://game.bonndrive.de/"
+     },
+     "author": "randomsnowflake",
+     "authorUrl": "https://github.com/randomsnowflake",
+     "desc": "Bonn Drive lets you drive along the Rhine, explore on foot or fly a helicopter over Bonn, with missions and police chases.",
+     "flags": [
+      "own engine"
+     ],
+     "screenshot": "screenshots/bonn.jpg",
+     "pick": false,
+     "added": "2026-12-26",
+     "tag": null
+    }
+   ],
+   "remixes": [],
+   "parents": []
+  },
+  {
    "id": "copenhagen",
    "city": "Copenhagen",
    "country": "Denmark",
