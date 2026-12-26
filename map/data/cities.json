@@ -160,6 +160,19 @@
      "added": "2026-10-29"
     },
     {
+     "title": "New York City Simulator",
+     "links": {
+      "play": "https://newyorkcitysimulator.pages.dev/"
+     },
+     "author": "choprasaksham2007-a11y",
+     "authorUrl": "https://github.com/choprasaksham2007-a11y",
+     "desc": "GTA-style mayhem in Manhattan. Steal cars, blast music, win street races, survive gang shootouts and outrun the cops at five stars.",
+     "flags": [],
+     "screenshot": "screenshots/new-york-city-simulator.jpg",
+     "pick": false,
+     "added": "2026-12-26"
+    },
+    {
      "title": "NYC Spin-off: EUC Thrills",
      "links": {
       "play": "https://vibezzzcoder.github.io/euc-nyc/",

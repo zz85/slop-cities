@@ -8,6 +8,10 @@
   "why": "X-Frame-Options: deny"
  },
  {
+  "url": "https://newyorkcitysimulator.pages.dev/",
+  "why": "CSP frame-ancestors 'self'"
+ },
+ {
   "url": "https://slop-calgary.edwinzhang.com",
   "why": "X-Frame-Options: deny"
  }
