@@ -967,6 +967,12 @@ remixes:
       by: "@mattiadmr"
       desc: A live Times Square where you can take over a billboard screen with your own ad (paid, from 1 EUR). Built on the phone mode from Slop New York Mini.
       screenshot: screenshots/new-york-make-it-anywhere.jpg
+    - name: New York City Simulator
+      play: https://newyorkcitysimulator.pages.dev/
+      added: 2026-12-26
+      by: choprasaksham2007-a11y
+      desc: Race through Manhattan traffic, dodge police roadblocks or park the car and explore on foot.
+      screenshot: screenshots/new-york-city-simulator.jpg
     - name: "NYC Spin-off: EUC Thrills"
       play: https://vibezzzcoder.github.io/euc-nyc/
       added: 2026-10-27
