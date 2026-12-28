@@ -1628,6 +1628,36 @@
    "parents": []
   },
   {
+   "id": "prague",
+   "city": "Prague",
+   "country": "Czechia",
+   "region": "Europe",
+   "lat": 50.08684,
+   "lon": 14.42069,
+   "original": false,
+   "entries": [
+    {
+     "title": "Prague, Czechia",
+     "links": {
+      "play": "https://app.czech-lajfff.rhiz3k.dev/",
+      "source": "https://github.com/czech-lajfff/czech-lajfff"
+     },
+     "author": "@Rhiz3K",
+     "authorUrl": "https://x.com/Rhiz3K",
+     "desc": "Czech LajFFF: an open-source 3D simulation of Prague, and eventually all of Czechia, in the browser, built with Three.js and WebGL 2 from open data (IPR Praha 3D buildings, ČÚZK terrain, OpenStreetMap, live PID transit timetables and Open-Meteo weather).",
+     "flags": [
+      "own engine"
+     ],
+     "screenshot": "screenshots/prague.jpg",
+     "pick": false,
+     "added": "2026-12-28",
+     "tag": null
+    }
+   ],
+   "remixes": [],
+   "parents": []
+  },
+  {
    "id": "seville",
    "city": "Seville",
    "country": "Spain",
