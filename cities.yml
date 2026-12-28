@@ -488,6 +488,18 @@ cities:
             desc: "Slop Pardubice: start on foot at Zelená brána, then walk, cycle, drive or fly through the old town, the castle grounds and along třída Míru."
             screenshot: screenshots/pardubice.jpg
 
+      - city: Prague
+        country: Czechia
+        coords: [50.08684, 14.42069]
+        takes:
+          - play: https://app.czech-lajfff.rhiz3k.dev/
+            added: 2026-12-28
+            source: https://github.com/czech-lajfff/czech-lajfff
+            by: "@Rhiz3K"
+            desc: "Czech LajFFF: an open-source 3D simulation of Prague, and eventually all of Czechia, in the browser, built with Three.js and WebGL 2 from open data (IPR Praha 3D buildings, ČÚZK terrain, OpenStreetMap, live PID transit timetables and Open-Meteo weather)."
+            flags: [own engine]
+            screenshot: screenshots/prague.jpg
+
       - city: Paris
         country: France
         coords: [48.8566, 2.3522]
