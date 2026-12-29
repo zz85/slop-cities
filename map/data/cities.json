@@ -1519,6 +1519,35 @@
    ]
   },
   {
+   "id": "nizhnevartovsk",
+   "city": "Nizhnevartovsk",
+   "country": "Russia",
+   "region": "Europe",
+   "lat": 60.9436,
+   "lon": 76.5544,
+   "original": false,
+   "entries": [
+    {
+     "title": "Nizhnevartovsk, Russia",
+     "links": {
+      "play": "https://www.russiadrive.com/"
+     },
+     "author": "DV Games Studio",
+     "authorUrl": "https://www.dvgamesstudio.com/en/about/",
+     "desc": "Russia Drive: drive a worn-out saloon around a real block of a Siberian town from OpenStreetMap, with Soviet panel houses, ice under the snow and rooms for up to 50 friends. A highway with no loading screen leads to a second real quarter, Orekhovo-Borisovo in Moscow.",
+     "flags": [
+      "own engine"
+     ],
+     "screenshot": "screenshots/nizhnevartovsk.jpg",
+     "pick": false,
+     "added": "2026-12-29",
+     "tag": null
+    }
+   ],
+   "remixes": [],
+   "parents": []
+  },
+  {
    "id": "oslo",
    "city": "Oslo",
    "country": "Norway",
