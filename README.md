@@ -223,6 +223,7 @@ Projects in the same vein: city maps, three.js games, driving and racing.
 - **Zero to Gone** - [Play](https://zero-to-gone.vercel.app/) · [Tweet](https://x.com/AugustCastilIo/status/2114423589340377206) - by [@AugustCastilIo](https://x.com/AugustCastilIo). Roadster game with crushable cars.
 - **Eastside Drift** - [Play](https://eastside-drift.vercel.app/). *(unverified)*
 - **Teleoperator** - [Play](https://teleoperator.mindblown.ai/?car=roadster). *(unverified)*
+- **Base Reality** - [Play](https://playbasereality.com/) · [Source](https://github.com/doctorartin/base-reality-game) - by [doctorartin](https://github.com/doctorartin). A free browser open-world game set in playable parts of Malmö and Stockholm. Explore, drive and climb, or select a real-world block and download a creator kit to add to the shared map. No account needed to play. *(own engine)*
 
 <!-- /cities.yml:lists -->
 

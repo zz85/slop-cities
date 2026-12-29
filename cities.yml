@@ -1105,3 +1105,11 @@ other:
       added: 2026-10-26
       flags: [unverified]
       screenshot: screenshots/other-teleoperator.jpg
+    - name: Base Reality
+      play: https://playbasereality.com/
+      source: https://github.com/doctorartin/base-reality-game
+      added: 2026-12-29
+      by: doctorartin
+      desc: A free browser open-world game set in playable parts of Malmö and Stockholm. Explore, drive and climb, or select a real-world block and download a creator kit to add to the shared map. No account needed to play.
+      flags: [own engine]
+      screenshot: screenshots/other-base-reality.jpg
