@@ -75,7 +75,7 @@ cities:
         country: Kazakhstan
         coords: [43.2389, 76.9270]
         takes:
-          - play: https://almaty-2026.sskd.tech/
+          - play: https://almaty-2027.sskd.tech/
             added: 2026-12-24
             source: https://github.com/etozhealkhipce/almaty-2026
             by: etozhealkhipce
