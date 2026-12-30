@@ -517,6 +517,14 @@ cities:
             by: yymir
             desc: "Virtual Oslo: real terrain from the fjord to Ekeberg, tram lines and 23,000 mapped trees."
             flags: [githack]
+          - tag: Tiny Oslo
+            play: https://tinyoslo.com/
+            source: https://github.com/magnushamrin/tiny-oslo
+            added: 2026-12-31
+            by: magnushamrin
+            desc: "Tiny Oslo: a detailed interactive isometric map of Oslo with recognizable buildings, streets, landmarks, building cards and gull's-eye flight."
+            flags: [isometric, own engine]
+            screenshot: screenshots/oslo-tiny-oslo.jpg
 
       - city: Seville
         country: Spain
