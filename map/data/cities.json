@@ -1543,6 +1543,24 @@
      "pick": false,
      "added": "2026-10-30",
      "tag": null
+    },
+    {
+     "title": "Oslo, Norway (Tiny Oslo)",
+     "links": {
+      "play": "https://tinyoslo.com/",
+      "source": "https://github.com/magnushamrin/tiny-oslo"
+     },
+     "author": "magnushamrin",
+     "authorUrl": "https://github.com/magnushamrin",
+     "desc": "Tiny Oslo: a detailed interactive isometric map of Oslo with recognizable buildings, streets, landmarks, building cards and gull's-eye flight.",
+     "flags": [
+      "isometric",
+      "own engine"
+     ],
+     "screenshot": "screenshots/oslo-tiny-oslo.jpg",
+     "pick": false,
+     "added": "2026-12-31",
+     "tag": "Tiny Oslo"
     }
    ],
    "remixes": [],
